@@ -1,0 +1,58 @@
+
+/* Estilo dos botões de detalhes */
+.button-standard {
+    background-color: #00736f;
+    /* Cor do fundo */
+    color: white;
+    /* Cor do texto */
+    border: none;
+    /* Remove bordas */
+    border-radius: 4px;
+    /* Bordas arredondadas */
+    cursor: pointer;
+    /* Muda o cursor ao passar */
+    transition: background-color 0.3s;
+    /* Transição ao passar o mouse */
+    font-size: 10px;
+    /* Reduz o tamanho da fonte */
+}
+
+/* Efeito hover dos botões de detalhes */
+.button-standard:hover {
+    background-color: #005c54;
+    /* Nova cor ao passar o mouse */
+}
+
+/* Responsividade */
+@media all and (max-width: 768px) {
+
+    #tabela-orcamentos td,
+    #tabela-produtos td,
+    #tabela-serviços td,
+    #tabela-prevenda td,
+    #tabela-estoque td {
+        display: block;
+        /* Estilo em bloco para dispositivos pequenos */
+        position: relative;
+        /* Necessário para rótulos */
+        padding-left: 50%;
+        /* Espaçamento à esquerda para rótulo */
+    }
+
+    #tabela-orcamentos td:before,
+    #tabela-produtos td:before,
+    #tabela-serviços td:before,
+    #tabela-prevenda td:before,
+    #tabela-estoque td:before {
+        content: attr(data-label);
+        /* Rótulo baseado no atributo data-label */
+        color: #8a8a87;
+        /* Cor do rótulo */
+        font-weight: bold;
+        /* Peso do rótulo */
+        position: absolute;
+        /* Posiciona o rótulo corretamente */
+        left: 5px;
+        /* Espaço à esquerda do rótulo */
+    }
+}
